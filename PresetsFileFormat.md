@@ -37,7 +37,8 @@ An example of a presets file:
             "tries-per-chunk": 16
         }
     }
-}```
+}
+```
 
 In the above example I have organized it based on what the section contained - dimension lists, biome lists, blocks and feature generator parameters. If, in a config, I wished to use the blocks preset "iron-mix-1", it would be as ``$blocks.iron-mix-1`` and if I wanted to reference the "open-area" biomes preset, it would be ``$biomes.open-area``.
 
