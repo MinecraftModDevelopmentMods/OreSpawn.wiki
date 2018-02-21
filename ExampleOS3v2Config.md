@@ -51,7 +51,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			"blocks": [ { "name": "tconstruct:ore", "chance": 100 } ],
 			"replaces": "default",
 			"feature": "precision",
-			"paramters": {
+			"parameters": {
 				"minHeight": 0,
 				"maxHeight": 128,
 				"numObjects": 8,
