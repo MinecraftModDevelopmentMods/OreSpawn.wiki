@@ -21,7 +21,7 @@ The bare minimum required for an OreSpawn 3 config file is, then, as follows:
             "dimensions": [],
             "biomes": { "excludes": [] },
             "parameters": {
-				"size": 8,
+		"size": 8,
                 "variation": 4,
                 "frequency": 5,
                 "minHeight": 0,
