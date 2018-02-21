@@ -49,32 +49,39 @@ The example above shouldn't work - but shows how the bits would work together. T
 The actual JSON for specifying a new set of ore-spawns is as follows:
 ```json
 {
-  "version" : "1.2",
-  "dimensions" : [
-    {
-      "dimension" : -1,
-      "ores": [
-        {
-          "blocks": [ { "name":"minecraft:quartz_ore", "chance":100 } ],
-          "parameters": {
-            "size": 15,
-            "variation": 4,
-            "frequency": 7.0,
-            "minHeight": 0,
-            "maxHeight": 128
-          },
-          "feature": "default",
-          "replace_block": "default",
-          "biomes": []
-        }
-      ]
-    }
-  ]
+	"version": "2.0",
+	"spawns": {
+		"quartz_ore": {
+			"retrogen": false,
+			"enabled": true,
+			"feature": "default",
+			"replaces": "default",
+			"dimensions": [
+				"-1"
+			],
+			"biomes": {
+				"excludes": []
+			},
+			"parameters": {
+				"size": 15,
+				"variation": 4,
+				"frequency": 7,
+				"minHeight": 0,
+				"maxHeight": 128
+			},
+			"blocks": [
+				{
+					"name": "minecraft:quartz_ore",
+					"chance": 100
+				}
+			]
+		}
+	}
 }
 ```
 
 Explained:
-The "version" defines which version of the JSON this file is in - right now we are on "version 1.2" of the OreSpawn 3 format. The rest of the file is an array, under the "dimensions" name.
+The "version" defines which version of the JSON this file is in - right now we are on "version 2.0" of the OreSpawn 3 format. The rest of the file is an array, under the "dimensions" name.
 
 In that array is a set of entries, with an optional "dimension" tag (if it is excluded, it means "applies to all dimensions except the Nether and the End") - in the above example it is specified as "-1" - the Nether. This is followed by the "ores" array, which defines the ores to spawn in that dimension.
 
