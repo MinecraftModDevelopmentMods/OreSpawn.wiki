@@ -5,7 +5,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
     "version": "2.0",
 	"spawns": {
 		"advanced rocketry dilition": {
-		    "retrogen": false,
+			"retrogen": false,
 			"enabled": true,
 			"dimensions": [],
 			"biomes": { "excludes": [] },
@@ -25,7 +25,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			}
 		},
 		"ic2 copper": {
-		    "retrogen": false,
+			"retrogen": false,
 			"enabled": true,
 			"dimensions": [],
 			"biomes": { "excludes": [] },
@@ -33,7 +33,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			"replaces": "default",
 			"feature": "clusters",
 			"parameters": {
-			    "minHeight": 32,
+				"minHeight": 32,
 				"maxHeight": 96,
 				"minAttempts": 4,
 				"maxAttempts": 12,
@@ -44,7 +44,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			}
 		},
 		"TiC cobalt": {
-		    "retrogen": false,
+			"retrogen": false,
 			"enabled": true,
 			"dimensions": [ -1 ],
 			"biomes": { "excludes": [] },
