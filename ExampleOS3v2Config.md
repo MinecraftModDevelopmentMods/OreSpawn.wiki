@@ -24,7 +24,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 				"wander": 50
 			}
 		},
-	    "ic2 copper": {
+		"ic2 copper": {
 		    "retrogen": false,
 			"enabled": true,
 			"dimensions": [],
