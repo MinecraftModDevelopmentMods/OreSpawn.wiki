@@ -29,7 +29,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			"enabled": true,
 			"dimensions": [],
 			"biomes": { "excludes": [] },
-			"blocks": [ { "name": "ic2:resource", "state": "variant=1", "chance": 100 } ],
+			"blocks": [ { "name": "ic2:resource", "state": type=copper_ore, "chance": 100 } ],
 			"replaces": "default",
 			"feature": "clusters",
 			"parameters": {
