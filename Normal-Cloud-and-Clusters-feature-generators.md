@@ -6,7 +6,7 @@ There are no definitive examples available at this time, so instead I'll just li
 
 #### Shared Parameters
 * maxSpread - the maximum diameter of the cloud or center-to-center maximum separation of spawned nodes across the chosen center
-* medianSize - average diameter of the cloud, modified by "variance" - please note that a bug was found when reviewing the code to make this documentation that indicates these numbers are not properly utilized.
+* medianSize - average diameter of the cloud, modified by "variance"
 * variation - +/- deviation from ``medianSize`` (see note on ``mediaSize``)
 * frequency - how often this will succeed at being spawned as a feature
 * minAttempts - minimum number of times to try to place this feature
