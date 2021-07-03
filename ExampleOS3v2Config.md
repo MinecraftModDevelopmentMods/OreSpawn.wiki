@@ -48,7 +48,7 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 			"enabled": true,
 			"dimensions": [ -1 ],
 			"biomes": { "excludes": [] },
-			"blocks": [ { "name": "tconstruct:ore", "chance": 100 } ],
+			"blocks": [ { "name": "tconstruct:ore", "state": "type=cobalt", "chance": 100 } ],
 			"replaces": "default",
 			"feature": "precision",
 			"parameters": {
