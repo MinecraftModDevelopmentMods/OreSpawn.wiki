@@ -4,12 +4,12 @@ What follows is a (hopefully!) working config that should add spawns of 3 differ
 {
     "version": "2.0",
 	"spawns": {
-		"advanced rocketry dilition": {
+		"advanced rocketry dilithium": {
 			"retrogen": false,
 			"enabled": true,
 			"dimensions": [],
 			"biomes": { "excludes": [] },
-			"blocks": [ { "name": "libvulpes:ore0", "chance": 100 } ],
+			"blocks": [ { "name": "libvulpes:ore0", "state": "variant=0", "chance": 100 } ],
 			"replaces": "default",
 			"feature": "vein",
 			"parameters": {
