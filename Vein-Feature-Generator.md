@@ -3,7 +3,7 @@ The ``vein`` feature generator attempts to spawn a long, snaking "vein" of an or
 As no canonical example of this generator exists, here are the parameters it takes and an explanation of them:
 * minHeight - the minimum Y level a vein can spawn at or reach
 * maxHeight - the maximum Y level a vein can spawn at or reach
-* variation - the amount of variation in the size of the "node" generated at each "step" of the vein as well as the difference in length of the vein
+* variation - the amount of variation in the size of the "node" generated at each "step" of the vein as well as the difference in length of the vein, should be smaller than or equal to size
 * frequency - how frequently the feature will be generated
 * minAttempts - minimum number of times to try and generate this feature
 * maxAttempts - maximum number of times to try and generate this feature
