@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 The ``normal-cloud`` feature generator and the ``clusters`` generator both have similar underlying math to the placement. Both start by selecting a central point and then using a "normal distribution" model to create a "point cloud" around that central point where they will actually generate the feature.
 
 Where the ``normal-cloud`` will put a single ore at each of those outlying points, the ``clusters`` will generate small spawns of user-determined size at each of those points.

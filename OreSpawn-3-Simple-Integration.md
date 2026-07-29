@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 The easiest way to use MMD OreSpawn to generate your ore spawns:
   1) Create one or more JSON configs (see [Json Documentation](OreSpawn-3-JSON-Documentation))
   2) Put them in your assets directory (``src/main/resources/assets/<your-mod-id>``) in a sub-directory named something you've chosen, make note of this

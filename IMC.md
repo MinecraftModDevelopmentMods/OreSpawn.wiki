@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 Create a class like:
 
 	public class BaseMetalsOreSpawn implements Function<OreSpawnAPI, SpawnLogic> {

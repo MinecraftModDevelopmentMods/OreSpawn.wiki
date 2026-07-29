@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 The Presets File is a simple but complex thing, containing a json object where the keys point to any form of values. More than that, you can even include a "presets" section in a raw config that only applies to that file. When referencing a preset you use the format of ``$<name>[.<name>...]`` building a path down the object tree.
 
 An example of a presets file:

@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 The ``precision`` generator attempts to create a spawn or spawns within every chunk it is called for that is within 1% of the total specified size for the spawn. The definitive example follows:
 
 ```json

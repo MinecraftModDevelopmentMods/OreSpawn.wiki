@@ -1,3 +1,7 @@
+> **Legacy OreSpawn 3 documentation for Minecraft 1.10/1.12.**
+> [Open the OS3 documentation index](OreSpawn-3-Legacy-Documentation) or
+> [go to the current OreSpawn 4 documentation](OreSpawn-4).
+
 What follows is a (hopefully!) working config that should add spawns of 3 different materials from 3 different mods - using 3 different feature generators.
 
 ```json
